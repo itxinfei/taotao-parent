@@ -20,8 +20,8 @@
   <a href="http://mail.qq.com/cgi-bin/qm_share?t=qm_mailme&email=f0hLSE9OTkdHTT8ODlEcEBI">
     <img src="https://img.shields.io/badge/邮箱-747011882@qq.com-blue?style=flat-square&logo=mail.ru" alt="邮箱">
   </a>
-  <a href="https://www.apache.org/licenses/LICENSE-2.0">
-    <img src="https://img.shields.io/badge/License-Apache%202.0-4CAF50?style=flat-square" alt="License">
+  <a href="LICENSE">
+    <img src="https://img.shields.io/badge/License-学习归档%20不授权-lightgrey?style=flat-square" alt="License">
   </a>
 </p>
 
@@ -45,6 +45,26 @@
 
 ---
 
+## 目录
+
+- [培训教学文档](#s1)
+- [功能特性](#s2)
+- [系统架构](#s3)
+- [技术栈](#s4)
+- [快速开始](#s5)
+- [项目结构](#s6)
+- [访问地址](#s7)
+- [配置说明](#s8)
+- [部署与运维](#s9)
+- [常见问题](#s10)
+- [界面预览](#s11)
+- [贡献](#s12)
+- [许可证](#s13)
+
+---
+
+<a id="s1"></a>
+
 ## 📚 培训教学文档
 
 从零开始系统学习本项目：
@@ -66,6 +86,8 @@
 
 ---
 
+<a id="s2"></a>
+
 ## 🚀 功能特性
 
 | 业务域 | 核心功能 |
@@ -78,6 +100,8 @@
 | ⚡ 异步解耦 | ActiveMQ 消息驱动索引同步与页面静态化 |
 
 ---
+
+<a id="s3"></a>
 
 ## 🏗️ 系统架构
 
@@ -124,6 +148,8 @@
 
 ---
 
+<a id="s4"></a>
+
 ## 🧰 技术栈
 
 <p align="center">
@@ -148,6 +174,8 @@
 | FastJSON / Jackson | 1.2.44 / 2.4.2 | JSON 序列化 |
 
 ---
+
+<a id="s5"></a>
 
 ## ⚡ 快速开始
 
@@ -240,6 +268,8 @@ cd taotao-portal-web && mvn tomcat7:run
 
 ---
 
+<a id="s6"></a>
+
 ## 📁 项目结构
 
 ```
@@ -277,6 +307,8 @@ taotao-parent
 
 ---
 
+<a id="s7"></a>
+
 ## 🌐 访问地址
 
 | 模块 | 地址 |
@@ -290,6 +322,8 @@ taotao-parent
 | 订单中心 | [http://localhost:8091](http://localhost:8091) |
 
 ---
+
+<a id="s8"></a>
 
 ## ⚙️ 配置说明
 
@@ -319,6 +353,8 @@ taotao-parent
 | 邮件告警凭据 | `mail.from` / `mail.authCode` / `mail.to` | 系统属性或环境变量（search-web） |
 
 ---
+
+<a id="s9"></a>
 
 ## 🛠️ 部署与运维
 
@@ -356,6 +392,8 @@ redis-cli -h localhost keys "ITEM_INFO*"
 ```
 
 ---
+
+<a id="s10"></a>
 
 ## ❓ 常见问题
 
@@ -436,6 +474,8 @@ mysql -u root -p taotao
 
 ---
 
+<a id="s11"></a>
+
 ## 📸 界面预览
 
 | 页面 | 截图 |
@@ -446,9 +486,13 @@ mysql -u root -p taotao
 
 ---
 
+<a id="s12"></a>
+
 ## 🤝 贡献
 
 欢迎提交 Issue 和 Pull Request！请阅读 [CONTRIBUTING.md](CONTRIBUTING.md)。
+
+<a id="s13"></a>
 
 ## 📄 许可证
 
