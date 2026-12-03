@@ -4,6 +4,15 @@
   <img src="docs/logo.png" alt="心飞淘淘" width="180"/>
 </p>
 
+<p align="center">
+  <b>GitHub Pages</b>　
+  <a href="https://itxinfei.github.io/taotao-parent/"><b>🌐 官网</b></a> ·
+  <a href="https://itxinfei.github.io/taotao-parent/demo/admin/"><b>🖥 后台演示</b></a> ·
+  <a href="https://itxinfei.github.io/taotao-parent/demo/app/"><b>📱 前台商城</b></a>
+</p>
+
+### 项目运行环境
+
 <h1 align="center">🛒 心飞淘淘</h1>
 
 <p align="center">
